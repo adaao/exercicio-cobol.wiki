@@ -58,5 +58,3 @@ OPERAÇÕES:
 	- SACAR
 	- DEPOSITAR
 	
-******* CRIAR REPOSITÓRIO NO GITHUB ********
-	
